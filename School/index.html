@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Registration Form</title>
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="school-name">
+    
+</div>
+    <div class="container">
+
+        <div class="form-header">
+            <h1>उच्च माध्यमिक विद्यालय, जगदीशपुर, बक्सर</h1>
+            <h2>Student Registration Form</h2> 
+             <p>(कृपया अपनी सही जानकारी भरें)</p>
+        </div>
+
+        <form id="registrationForm">
+
+            <!-- Personal Information -->
+            <h3>व्यक्तिगत जानकारी</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="name">पूरा नाम *</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="अपना पूरा नाम लिखें"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="fatherName">पिता का नाम *</label>
+                    <input
+                        type="text"
+                        id="fatherName"
+                        name="fatherName"
+                        placeholder="पिता का पूरा नाम लिखें"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender *</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">लिंग चुनें</option>
+                        <option value="Male">पुरुष</option>
+                        <option value="Female">महिला</option>
+                        <option value="Other">अन्य</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth *</label>
+                    <input
+                        type="date"
+                        id="dob"
+                        name="dob"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number *</label>
+                    <input
+                        type="tel"
+                        id="mobile"
+                        name="mobile"
+                        placeholder="10 अंकों का मोबाइल नंबर"
+                        pattern="[6-9][0-9]{9}"
+                        maxlength="10"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <!-- Address Information -->
+            <h3>पता (Address)</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="district">जिला (District) *</label>
+                    <select id="district" name="district" required>
+                        <option value="">जिला लोड हो रहा है...</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="block">Block *</label>
+                    <select
+                        id="block"
+                        name="block"
+                        required
+                        disabled
+                    >
+                        <option value="">पहले जिला चुनें</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="panchayat">Panchayat *</label>
+                    <select
+                        id="panchayat"
+                        name="panchayat"
+                        required
+                        disabled
+                    >
+                        <option value="">पहले Block चुनें</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="address">पूरा पता *</label>
+                    <textarea
+                        id="address"
+                        name="address"
+                        rows="3"
+                        placeholder="गांव, वार्ड नंबर, पोस्ट आदि लिखें"
+                        required
+                    ></textarea>
+                </div>
+
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" id="submitBtn">
+                Submit Registration
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
