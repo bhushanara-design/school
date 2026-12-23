@@ -13,10 +13,7 @@ app.use(express.static(__dirname));
 
 // Google Sheets Authentication
 const auth = new google.auth.GoogleAuth({
-    keyFile: path.join(
-        __dirname,
-        process.env.GOOGLE_APPLICATION_CREDENTIALS
-    ),
+    credentials: JSON.parse(process.env.GOOGLE_SERVICE_ACCOUNT_JSON),
     scopes: ['https://www.googleapis.com/auth/spreadsheets']
 });
 
